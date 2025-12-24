@@ -1,0 +1,10 @@
+temp/
+build/
+node_modules/
+*.tmp
+!*.html
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
